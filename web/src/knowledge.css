@@ -1,0 +1,252 @@
+.kb {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-rows: auto auto 1fr;
+  align-items: start;
+  gap: var(--space);
+  font-size: 13px;
+}
+.kb-search,
+.kb-library,
+.kb-eval {
+  grid-column: 1;
+}
+.kb-index {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  padding: 21px;
+  display: grid;
+  gap: 11px;
+}
+.kb-index h3,
+.kb-eval h2,
+.kb-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.kb-index h3 svg,
+.kb-eval h2 svg,
+.kb-link {
+  color: var(--blue);
+}
+.kb-index h3 {
+  margin-bottom: 7px;
+}
+.kb .sectionHead {
+  flex-wrap: wrap;
+  padding-block: 14px;
+}
+.kb .filters {
+  padding-bottom: 12px;
+}
+.kb-queries {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0 21px 19px;
+}
+.kb-queries button {
+  font-size: 12px;
+  color: #47618c;
+  background: #f1f5fc;
+  border-radius: 7px;
+  padding: 6px 10px;
+}
+.kb-queries button:hover:not(:disabled) {
+  background: #e4edff;
+  transform: translateY(-1px);
+}
+.kb-link {
+  font-size: 12px;
+  justify-self: start;
+}
+.kb-link svg {
+  transition: transform 0.2s;
+}
+.kb-link[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+.kb-bar {
+  height: 6px;
+  background: #edf1fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.kb-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 8px;
+  background: #3671ff;
+}
+.kb-index .actions .btn {
+  flex: auto;
+  padding-inline: 8px;
+}
+.kb-import {
+  background: #f6f9ff;
+  padding: 15px;
+  margin: 0 21px 16px;
+  border: 1px dashed #b3c8ef;
+  border-radius: 10px;
+  display: grid;
+  gap: 12px;
+}
+.kb-import input[type="file"] {
+  width: 100%;
+}
+.kb-import input::file-selector-button {
+  font: inherit;
+  background: #fff;
+  border: 0;
+  color: var(--blue);
+  cursor: pointer;
+}
+.kb-reveal {
+  overflow: hidden;
+}
+.kb-library .listRow {
+  align-items: flex-start;
+}
+.kb-library .listRow b {
+  overflow-wrap: anywhere;
+}
+.kb-library .listRow .actions {
+  margin-top: 7px;
+}
+.kb-symbol {
+  padding: 9px;
+  border-radius: 11px;
+  color: #326bff;
+  background: #edf3ff;
+}
+.kb-library details {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.kb-library details summary {
+  color: #2761da;
+}
+.kb-library .kb-source {
+  max-height: 350px;
+  overflow: auto;
+  background: #f6f8fc;
+  padding: 15px;
+  border-radius: 7px;
+}
+.kb-empty {
+  padding: 38px 16px;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  color: #7795c9;
+}
+.kb-eval > div:nth-child(2) {
+  padding: 0 21px 20px;
+}
+.kb-eval select {
+  font-size: 12px;
+  padding: 6px 9px;
+}
+.kb-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 18px 0;
+}
+.kb-metrics > div {
+  display: grid;
+  align-content: start;
+  gap: 9px;
+  background: #f7f9fc;
+  border-radius: 10px;
+  padding: 13px;
+}
+.kb-metrics > div:last-child {
+  background: #eff5ff;
+}
+.kb-metrics > div:not(:last-child) i {
+  background: #93a8c8;
+}
+.kb-metrics strong {
+  font-size: 21px;
+}
+.kb-cases {
+  margin-top: 10px;
+  max-height: 365px;
+  overflow: auto;
+}
+.kb-cases details {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.kb .kb-warning {
+  color: #a3530c;
+  background: #fff4df;
+}
+@media (max-width: 1180px) {
+  .kb {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+  .kb-index {
+    padding: 17px;
+  }
+  .kb-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 890px) {
+  .kb {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .kb-index {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+  .kb-index h3 {
+    margin-bottom: 0;
+  }
+  .kb-index .kb-bar,
+  .kb-index .actions,
+  .kb-index .kb-link {
+    grid-column: 1 / -1;
+  }
+  .kb-index .inline {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 620px) {
+  .kb-search .btn {
+    font-size: 12px;
+    padding-inline: 10px;
+  }
+  .kb .sectionHead {
+    padding-block: 13px;
+  }
+  .kb-queries {
+    margin: 0 15px 15px;
+  }
+  .kb-import {
+    margin: 0 15px 15px;
+  }
+  .kb-index {
+    display: flex;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .kb-index .kb-link {
+    align-self: flex-start;
+  }
+  .kb-eval > div:nth-child(2) {
+    padding-inline: 15px;
+  }
+  .kb-symbol {
+    padding: 5px;
+  }
+  .kb-eval select {
+    max-width: 210px;
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "libicu78": {
+    "Filename": "pool/main/i/icu/libicu78_78.2-2ubuntu1_amd64.deb",
+    "SHA256": "c8b97930f9e365d6d00978144b468ac8397ef07d2fb2c453869f05fc3a98c4ca"
+  },
+  "libnuma1": {
+    "Filename": "pool/main/n/numactl/libnuma1_2.0.19-1build1_amd64.deb",
+    "SHA256": "af7bc28b60948609a36719c249a89aef834812833909774538c19f9d984bef31"
+  },
+  "libpq5": {
+    "Filename": "pool/main/p/postgresql-18/libpq5_18.3-1_amd64.deb",
+    "SHA256": "ee5661960709a25cc502a13a78f5eb9f5ae6f54ec0d5cbea45ee92bdb100866f"
+  },
+  "liburing2": {
+    "Filename": "pool/main/libu/liburing/liburing2_2.14-1_amd64.deb",
+    "SHA256": "c0f1ed55d2eaa6e5d1224513b787c71348c6ab983e9c4178a417a7ffac3a8a00"
+  },
+  "libxslt1.1": {
+    "Filename": "pool/main/libx/libxslt/libxslt1.1_1.1.45-0.1_amd64.deb",
+    "SHA256": "d2ad5edf215939cc0fe74ca6cb9910060915233032a7c7074d4f206702c802a1"
+  },
+  "postgresql-18": {
+    "Filename": "pool/main/p/postgresql-18/postgresql-18_18.3-1_amd64.deb",
+    "SHA256": "713fdc1c1c550da0aca8f229afb3dc523968e5ff77ad44b5f66ed40b63961805"
+  },
+  "postgresql-client-18": {
+    "Filename": "pool/main/p/postgresql-18/postgresql-client-18_18.3-1_amd64.deb",
+    "SHA256": "321f798b71b6d82cdb335e64c759c84a0974f09b84b16fc77f3481c05e7235f6"
+  },
+  "liblzf1": {
+    "Filename": "pool/universe/libl/liblzf/liblzf1_3.6-4build1_amd64.deb",
+    "SHA256": "6a2aae75f9033bad511d093b25f82ab91f64ab20518d7c665066488b5211b711"
+  },
+  "postgresql-18-pgvector": {
+    "Filename": "pool/universe/p/pgvector/postgresql-18-pgvector_0.8.1-2_amd64.deb",
+    "SHA256": "b4063d1ca057ed846bf9aaa97773949c863117583104d545ba07206458006cc6"
+  },
+  "redis-server": {
+    "Filename": "pool/universe/r/redis/redis-server_8.0.5-1_amd64.deb",
+    "SHA256": "796bf2bb1a9571d4e6c8bda81ece2ceb695c11e02f0b2fcd1761aa285f181e86"
+  },
+  "redis-tools": {
+    "Filename": "pool/universe/r/redis/redis-tools_8.0.5-1_amd64.deb",
+    "SHA256": "2f048152958913c7f7c3d697c82d2a6325f059a46e85deb13719dde45eb6be8f"
+  }
+}

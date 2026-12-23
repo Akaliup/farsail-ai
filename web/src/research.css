@@ -1,0 +1,294 @@
+.research {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.research :is(.flex, .actions) {
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+.research :is(select, input:not([hidden])) {
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #d7e0ee;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: #fff;
+  color: #233957;
+  font: inherit;
+  font-size: 13px;
+}
+.research select {
+  max-width: min(100%, 320px);
+  text-overflow: ellipsis;
+}
+.research :is(a.btn, a.link) {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.research small {
+  display: block;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.rsUpload,
+.rsPrompt,
+.rsActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.rsUpload {
+  background: #f7faff;
+  border: 1px dashed #c9dafa;
+  border-radius: 12px;
+  padding: 22px 18px;
+}
+.rsSymbol {
+  display: grid;
+  place-items: center;
+  border: 1px solid #dce6fa;
+  background: white;
+  border-radius: 12px;
+  color: var(--blue);
+  width: 46px;
+  height: 46px;
+}
+.rsGrid,
+.rsPanels,
+.rsScores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  gap: 12px;
+}
+.rsGrid label,
+.rsPanels > div,
+.rsScores > div {
+  min-width: 0;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  font-size: 13px;
+}
+.rsPrompt input {
+  flex: 1 1 280px;
+}
+.rsPreview,
+.rsProgress,
+.rsEvidence {
+  background: #f6f9fe;
+  overflow: hidden;
+  border-radius: 10px;
+  line-height: 1.7;
+  font-size: 13px;
+}
+.rsPreview,
+.rsProgress {
+  padding: 15px;
+}
+.rsProgress {
+  position: sticky;
+  bottom: 90px;
+  border: 1px solid #c8dcff;
+  color: #194cb8;
+}
+.research .v3facts button[aria-pressed="true"] {
+  background: #edf4ff;
+  box-shadow: inset 0 0 0 1px #aac7fc;
+  color: #144fcd;
+}
+.rsRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns:
+    minmax(155px, 2.25fr) repeat(5, minmax(70px, 1fr))
+    82px 16px;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  justify-items: start;
+  white-space: normal;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  padding: 15px 12px;
+  min-width: 0;
+}
+.rsRow > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.rsHead {
+  padding: 11px 12px;
+  background: #f7f9fc;
+  color: var(--muted);
+  font-size: 12px;
+  border-radius: 8px;
+}
+.rsItem {
+  border-bottom: 1px solid #e9eef6;
+}
+.rsRow[aria-expanded="true"],
+button.rsRow:hover {
+  background: #f8faff;
+}
+.rsRow[aria-expanded="true"] > svg {
+  transform: rotate(90deg);
+}
+.rsPanels {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 18px;
+}
+.rsPanels p,
+.rsEvidence p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+  color: #344769;
+}
+.rsEvidence > p {
+  padding: 10px 18px;
+}
+.rsEvidence .rsWarn {
+  color: #974100;
+  background: #fff6e9;
+}
+.rsScores {
+  padding: 16px 18px;
+  background: #eff4fd;
+}
+.rsScores i {
+  height: 4px;
+  background: #dbe7fb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.rsScores i span {
+  height: 100%;
+  display: block;
+  transform-origin: left;
+  background: var(--blue);
+}
+.rsActions {
+  padding: 14px 10px;
+  justify-content: flex-end;
+}
+.rsActions small {
+  margin-right: auto;
+}
+.research summary {
+  cursor: pointer;
+  color: #2457ba;
+}
+.research :is(button, a, input, select, summary) {
+  transition:
+    background 0.18s,
+    transform 0.18s,
+    border-color 0.18s;
+}
+.research :is(button, a):active {
+  transform: scale(0.98);
+}
+.research
+  :is(
+    .rsItem,
+    .rsGrid,
+    .rsUpload,
+    .rsPanels,
+    .rsActions,
+    .rsPrompt,
+    .rsProgress
+  ) {
+  animation: sail-in 0.23s ease both;
+}
+@media (max-width: 1150px) {
+  .rsRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 14px 5px;
+    gap: 8px;
+  }
+  .rsRow > span:first-child {
+    grid-column: 1/3;
+  }
+  .rsRow > span:nth-last-child(2) {
+    grid-row: 1;
+    grid-column: 3;
+    justify-self: end;
+  }
+  .rsRow > svg {
+    justify-self: end;
+  }
+  .rsRow [data-label]:before {
+    display: block;
+    content: attr(data-label);
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 400;
+    margin-bottom: 5px;
+  }
+  .rsHead {
+    display: none;
+  }
+  .rsPanels {
+    grid-template-columns: 1fr;
+  }
+  .rsActions input {
+    flex: 1 1 180px;
+  }
+  .rsSymbol {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .rsUpload .grow {
+    flex-basis: 100%;
+  }
+  .rsUpload {
+    padding: 14px;
+  }
+  .research .actions {
+    width: 100%;
+  }
+  .rsGrid,
+  .rsScores {
+    grid-template-columns: 1fr 1fr;
+  }
+  .rsActions {
+    gap: 8px;
+  }
+  .research .rsRow {
+    min-height: 44px;
+  }
+  .rsPrompt input {
+    width: 100%;
+  }
+  .research .v3filters {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 650px) {
+  .research .v3filters > input {
+    flex: 1 1 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+  .research .rsPrompt label {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .research .rsPrompt input[type="file"] {
+    width: 100%;
+    margin-top: 8px;
+  }
+  .research .actions select {
+    max-width: 100%;
+    width: 100%;
+  }
+  .research .rsEvidence {
+    scroll-margin-top: 70px;
+  }
+}

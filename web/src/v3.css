@@ -1,0 +1,704 @@
+/* FarSail 3 · operating workspace */
+:root {
+  --muted: #59687f;
+  --blue: #235eee;
+  --vsoft: #f2f6ff;
+  --line: #e3e9f1;
+  background: #f7f9fc;
+}
+.shell .card {
+  border-radius: 13px;
+  box-shadow: 0 1px 2px #0f254104;
+}
+.shell .navItem {
+  height: 37px;
+  min-height: 35px;
+}
+.shell .navSection {
+  gap: 2px;
+}
+.shell nav {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.shell .navItem.active,
+.shell .navItem.active svg {
+  color: #154fcf;
+}
+.shell .navItem.active i {
+  background: #eaf1ff;
+}
+.shell .pageTitle {
+  font-size: 23px;
+}
+.shell .ask {
+  background: #f5f8ff;
+}
+.shell .ask .waves {
+  opacity: 0.35;
+}
+.shell .content {
+  gap: 16px;
+}
+.v3band {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 8px 0;
+}
+.v3band button {
+  padding: 9px 18px;
+  gap: 12px;
+  text-align: left;
+  justify-content: start;
+  min-width: 0;
+}
+.v3band button + button {
+  border-left: 1px solid var(--line);
+}
+.v3band button:hover,
+.v3row:hover,
+.v3history:hover,
+.v3timeline:hover {
+  background: #f7faff;
+}
+.v3band svg {
+  color: var(--blue);
+}
+.v3band button > svg:last-child {
+  color: #8696ad;
+}
+.v3band strong {
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+  margin-left: auto;
+}
+.v3band span {
+  font-weight: 600;
+  font-size: 13px;
+}
+.v3band small,
+.v3row small,
+.v3note small,
+.v3stat small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 12px;
+}
+.v3box {
+  padding: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.v3box > .flex {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v3box h2,
+.v3box h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.v3box h2 {
+  font-size: 16px;
+}
+.v3box h2 em,
+.v3tabs em {
+  font-size: 12px;
+  color: var(--blue);
+}
+.v3filters,
+.v3tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+}
+.v3filters {
+  margin: 15px 0;
+}
+.v3filters > input,
+.v3filters select,
+.v3form input,
+.v3form textarea,
+.v3detail select,
+.v3box > select {
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d7dfec;
+  background: white;
+  border-radius: 8px;
+  outline-offset: 2px;
+  font-size: 13px;
+}
+.v3filters select {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+.v3filters > input {
+  flex: 1;
+  max-width: 320px;
+  min-width: min(100%, 170px);
+}
+.v3form textarea {
+  width: 100%;
+  min-height: 86px;
+  resize: vertical;
+}
+.v3filters label {
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.v3filters .v3tabs {
+  margin-right: auto;
+}
+.v3tabs {
+  gap: 3px;
+  padding: 3px;
+  background: #f1f4f8;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 10px;
+}
+.v3tabs button {
+  padding: 8px 11px;
+  font-size: 13px;
+  border-radius: 7px;
+  color: #52617a;
+}
+.v3tabs button[aria-pressed="true"] {
+  background: #fff;
+  box-shadow: 0 1px 4px #172c5318;
+  color: #133b91;
+  font-weight: 600;
+}
+.v3filters button[aria-pressed="true"].btn {
+  background: var(--vsoft);
+  border-color: #a7c0f3;
+  color: var(--blue);
+}
+.v3row {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.05fr) minmax(0, 1.45fr) minmax(0, 1fr)
+    103px;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding: 16px 8px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.v3row > *,
+.v3row .product,
+.v3product,
+.v3row .product > div {
+  min-width: 0;
+  max-width: 100%;
+}
+.v3row b {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.v3product {
+  text-align: left;
+  justify-content: flex-start;
+  white-space: normal;
+}
+.v3row .product strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.v3row > span,
+.v3row > .actions {
+  justify-self: end;
+}
+.v3row small {
+  line-height: 1.6;
+}
+.v3red,
+.v3amber,
+.v3blue,
+.v3row b.v3red,
+.v3row b.v3amber {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  width: fit-content;
+  border-radius: 6px;
+  font-size: 12px;
+  padding: 4px 7px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.v3red,
+.v3row b.v3red {
+  background: #fff0ef;
+  color: #bb3028;
+}
+.v3amber,
+.v3row b.v3amber {
+  background: #fff5e7;
+  color: #965007;
+}
+.v3blue {
+  background: #edf4ff;
+  color: #184eb9;
+}
+.v3note,
+.v3form,
+.v3profile,
+.v3timeline,
+.v3detail[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}
+.v3note {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.v3note .flex {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.v3note:last-child {
+  border: 0;
+}
+.v3note p,
+.v3profile p {
+  line-height: 1.65;
+  margin: 0;
+}
+.v3form > .btn {
+  align-self: flex-start;
+}
+.v3form .v3filters {
+  margin-bottom: 0;
+}
+.v3detail {
+  padding: 12px;
+  background: #f7f9fd;
+  border-radius: 9px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.v3detail summary {
+  color: #1d54b4;
+  font-weight: 500;
+}
+.v3signal {
+  font-size: 13px;
+  line-height: 1.6;
+  border-left: 3px solid #e69d42;
+  background: #fff8ef;
+  padding: 10px 12px;
+  overflow-wrap: anywhere;
+}
+.v3signal b {
+  margin-right: 5px;
+  color: #8b4803;
+}
+.v3history,
+.v3timeline {
+  padding: 12px;
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  white-space: normal;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.v3timeline {
+  gap: 7px;
+  border-width: 0 0 0 2px;
+  border-radius: 0;
+}
+.v3sticky {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  z-index: 1;
+}
+.v3dock {
+  display: none;
+}
+.v3box :where(input, select, textarea):focus-visible,
+.v3detail input:focus-visible {
+  outline: 2px solid #80a8ff;
+}
+.v3box .hint {
+  margin-top: 14px;
+}
+.v3box button:not(:disabled):hover,
+.v3dock button:hover {
+  transform: translateY(-1px);
+}
+.v3profile,
+.v3note,
+.v3timeline,
+.v3row,
+.v3detail[open] > *:not(summary),
+.v3dock,
+.v3band,
+.v3box,
+.v3filters,
+.v3tabs,
+.v3band button,
+.v3signal {
+  animation: sail-in 0.25s ease both;
+}
+@keyframes sail-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 1150px) {
+  .v3band button {
+    padding: 9px 12px;
+    gap: 8px;
+  }
+  .v3band button > svg:last-child {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  .v3band {
+    grid-template-columns: 1fr 1fr;
+    padding: 5px;
+  }
+  .v3band button {
+    padding: 10px;
+    white-space: normal;
+  }
+  .v3band button:nth-child(odd) {
+    border: 0;
+  }
+  .v3band button:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+  .v3band button small {
+    font-size: 11px;
+  }
+  .v3band strong {
+    font-size: 18px;
+  }
+  .v3row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 16px 0;
+  }
+  .v3row > div:nth-child(2) {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .v3row > div:nth-child(3) {
+    grid-row: 3;
+    grid-column: 1/-1;
+  }
+  .v3row > .actions,
+  .v3row > span {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .v3box {
+    padding: 15px;
+  }
+  .v3tabs button {
+    padding: 9px 8px;
+    font-size: 12px;
+  }
+  .v3filters > input {
+    max-width: none;
+  }
+  .v3filters input,
+  .v3filters select {
+    min-height: 40px;
+  }
+  .v3dock {
+    position: fixed;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fffffff5;
+    backdrop-filter: blur(14px);
+    z-index: 18;
+    border-top: 1px solid var(--line);
+    padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+  }
+  .v3dock button {
+    min-height: 50px;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 11px;
+    color: #4e5f77;
+  }
+  .v3dock button[aria-current="page"] {
+    color: #1b58df;
+    font-weight: 600;
+  }
+  .shell main {
+    padding-bottom: calc(90px + env(safe-area-inset-bottom));
+  }
+  .shell .toast {
+    bottom: 80px;
+  }
+  .shell .pageTitle {
+    font-size: 20px;
+  }
+  .v3form > .btn,
+  .v3box .btn,
+  .v3detail .btn {
+    min-height: 40px;
+  }
+}
+@media (max-width: 420px) {
+  .v3band button > svg {
+    display: none;
+  }
+  .v3profile .flex {
+    flex-wrap: wrap;
+  }
+  .v3sticky {
+    gap: 8px;
+  }
+  .v3sticky .btn {
+    padding: 0 8px;
+  }
+  .v3tabs {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shell *,
+  .shell *::before,
+  .shell *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.v3desk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 16px;
+  align-items: start;
+}
+.v3desk .cp,
+.v3desk .cp-hero,
+.v3desk .cp-result,
+.v3desk .stack,
+.v3desk .card {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.v3desk .cp-hero > .flex {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.v3context {
+  position: sticky;
+  top: 14px;
+  overflow-wrap: anywhere;
+}
+.v3context .link {
+  align-self: flex-start;
+  text-align: left;
+  white-space: normal;
+}
+.v3feed {
+  border: 1px solid #dbe6fa;
+  border-radius: 12px;
+  background: #f7faff;
+  margin: 12px;
+  padding: 14px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.v3feed .flex {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.v3feed ol {
+  padding: 0;
+  margin: 12px 0;
+  list-style: none;
+}
+.v3feed li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 6px 0;
+  animation: sail-in 0.22s ease both;
+}
+.v3feed li small {
+  font-variant-numeric: tabular-nums;
+  flex: none;
+}
+.v3context .v3feed {
+  margin: 10px 0;
+}
+@media (max-width: 1220px) {
+  .v3desk {
+    grid-template-columns: 1fr;
+  }
+  .v3context {
+    position: static;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .v3feed li {
+    animation: none;
+  }
+}
+
+.v3path,
+.v3facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+  gap: 10px;
+}
+.v3path .btn {
+  height: auto;
+  padding: 14px 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+}
+.v3path .btn[aria-pressed="true"] {
+  color: #174cbd;
+  border-color: #95b6fb;
+  background: #edf4ff;
+}
+.v3facts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.v3facts > .v3note {
+  background: #f7f9fd;
+  text-align: left;
+  padding: 12px;
+  gap: 6px;
+  border: 0;
+  border-radius: 10px;
+}
+.v3facts b {
+  font-size: 19px;
+  word-break: break-word;
+}
+.v3facts .v3note small {
+  margin: 0;
+}
+.v3box .summary .link {
+  align-self: flex-start;
+}
+@media (max-width: 760px) {
+  .v3facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.shell aside nav {
+  gap: 13px;
+  min-height: 0;
+}
+.shell .sideBottom {
+  padding: 9px 14px 10px;
+  gap: 4px;
+}
+.shell .sideBottom .ask {
+  padding: 10px 12px;
+}
+.shell .sideBottom .ask small,
+.shell .sideBottom .ask .waves {
+  display: none;
+}
+.shell .brand {
+  min-height: 64px;
+  height: 64px;
+}
+.shell .navItem {
+  height: 35px;
+  min-height: 34px;
+}
+@media (min-height: 900px) {
+  .shell .navItem {
+    height: 35px;
+  }
+}
+@media (max-height: 860px) {
+  .shell aside nav {
+    gap: 9px;
+  }
+  .shell .navSection {
+    gap: 1px;
+  }
+  .shell .navItem {
+    height: 34px;
+  }
+  .shell .brand {
+    min-height: 56px;
+    height: 56px;
+  }
+}
+@media (max-width: 800px) {
+  .v3sticky {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+  .v3dock {
+    z-index: 7;
+  }
+}
+
+/* Keep the first actionable decision in view on laptop displays. */
+@media (min-width: 1200px) and (max-height: 960px) {
+  .shell[data-page="运营总览"] main {
+    padding-top: 18px;
+  }
+  .shell[data-page="运营总览"] .pageHead {
+    margin-bottom: 14px;
+  }
+  .shell[data-page="运营总览"] .content {
+    gap: 13px;
+  }
+  .shell[data-page="运营总览"] .kpi {
+    min-height: 123px;
+    padding: 12px 18px;
+  }
+  .shell[data-page="运营总览"] .sectionHead {
+    min-height: 52px;
+  }
+  .shell[data-page="运营总览"] .activityRow {
+    height: 49px;
+  }
+  .shell[data-page="运营总览"] .chart {
+    min-height: 197px;
+    margin-bottom: 12px;
+  }
+  .shell[data-page="运营总览"] .legend {
+    margin-bottom: 9px;
+  }
+}

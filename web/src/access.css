@@ -1,0 +1,136 @@
+.accessIdentity,
+.traceOpen,
+.memberRow,
+.traceDetails {
+  border-radius: 12px;
+  padding: 15px 18px;
+  background: #f6f9ff;
+  overflow-wrap: anywhere;
+}
+.accessIdentity,
+.traceOpen {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.accessIdentity .grow {
+  min-width: min(230px, 100%);
+}
+.accessForm {
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+}
+.accessFields {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+}
+.accessFields select {
+  border: 1px solid #dce2ec;
+  min-height: 38px;
+  padding: 8px;
+  border-radius: 9px;
+  background: white;
+}
+.signIn {
+  padding: 20px;
+  background:
+    radial-gradient(ellipse at 70% 25%, #e5efff, transparent 58%), #f7faff;
+}
+.signIn section {
+  width: min(410px, 100%);
+  padding: 32px;
+  box-shadow: 0 14px 50px #28478c0f;
+}
+.signIn .btn {
+  width: 100%;
+}
+.user b {
+  max-width: 125px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.traceOpen {
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+  gap: 12px;
+}
+.traceOpen:hover,
+.traceOpen[aria-expanded="true"] {
+  background: #edf3ff;
+}
+.traceOpen > svg:last-child {
+  transition: transform 0.22s;
+}
+.traceOpen[aria-expanded="true"] > svg:last-child {
+  transform: rotate(180deg);
+}
+.traceBlock + .traceBlock {
+  margin-top: -8px;
+}
+.traceDetails {
+  background: white;
+  padding: 14px 5px;
+}
+.traceLine {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) minmax(24px, 2fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+  font-size: 13px;
+}
+.traceLine > div {
+  background: #f0f4fb;
+  height: 7px;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+.traceLine i {
+  position: absolute;
+  background: #497bfa;
+  height: 100%;
+  border-radius: 4px;
+  min-width: 3px;
+  transform-origin: left;
+}
+@media (max-height: 920px) {
+  nav {
+    gap: 14px;
+  }
+  .navItem {
+    height: 39px;
+  }
+  .brand {
+    height: 66px;
+    min-height: 66px;
+  }
+  .sideBottom {
+    padding-top: 13px;
+  }
+}
+@media (max-width: 640px) {
+  .traceOpen {
+    padding: 11px;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .traceLine {
+    font-size: 12px;
+    gap: 6px;
+    grid-template-columns: 105px 1fr auto;
+  }
+  .traceOpen > svg:first-child {
+    display: none;
+  }
+  .accessIdentity {
+    padding: 13px;
+    gap: 10px;
+  }
+  .accessIdentity .avatar {
+    display: none;
+  }
+}

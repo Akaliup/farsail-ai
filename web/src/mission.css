@@ -1,0 +1,491 @@
+.archShortcut,
+.archTabs button,
+.archMap button,
+.archFlow button,
+.msQuick button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #44597b;
+  font: inherit;
+  transition:
+    background 0.18s,
+    color 0.18s,
+    transform 0.18s,
+    border-color 0.18s;
+}
+.archShortcut {
+  height: 33px;
+  padding: 0 10px;
+  font-weight: 600;
+  color: #2056ca;
+  background: #eff5ff;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.archShortcut:hover,
+.archMap button:hover,
+.archFlow button:hover,
+.archTabs button:hover {
+  background: #eef5ff;
+  color: #184ed5;
+  transform: translateY(-1px);
+}
+.arch button:active,
+.archShortcut:active,
+.msQuick button:active {
+  transform: scale(0.97);
+}
+.arch {
+  padding: 20px;
+  min-width: 0;
+}
+.arch h2,
+.arch h3,
+.msReceipt h3,
+.msStart h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.arch h2 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.archTabs,
+.archFoot,
+.archQuick,
+.msQuick,
+.msSteps,
+.msPending,
+.msSource,
+.msSource label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.archTabs {
+  border-bottom: 1px solid #e4eaf4;
+  gap: 20px;
+}
+.archTabs button {
+  position: relative;
+  padding: 10px 4px 13px;
+  font-weight: 600;
+}
+.archTabs button[aria-pressed="true"],
+.archTabs button[aria-pressed="true"] small,
+.archMap button[aria-pressed="true"] small {
+  color: #1555d9;
+}
+.archTabs i {
+  position: absolute;
+  height: 3px;
+  inset: auto 0 -1px;
+  background: #2563eb;
+  border-radius: 4px;
+}
+.archGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 28%);
+  gap: 20px;
+}
+.archMap,
+.archInfo,
+.archState {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.archMap {
+  background:
+    radial-gradient(#dce7fa 0.85px, transparent 0.9px) 0 0/14px 14px,
+    #f7faff;
+  padding: 16px;
+  border-radius: 12px;
+  gap: 19px;
+}
+.archLayer {
+  display: grid;
+  grid-template-columns: 85px repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 10px;
+  position: relative;
+  flex: 1;
+}
+.archLayer:not(:last-child):after {
+  content: "";
+  position: absolute;
+  bottom: -19px;
+  left: calc(50% + 46px);
+  height: 19px;
+  border-left: 1px dashed #9ab9ec;
+}
+.archLabel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #304363;
+  font-weight: 600;
+  gap: 4px;
+  font-size: 12px;
+}
+.archLabel span,
+.archLabel svg {
+  color: #5879ad;
+  font-size: 11px;
+}
+.archMap button,
+.archFlow button {
+  padding: 12px 8px;
+  border-radius: 9px;
+  border: 1px solid #dce5f2;
+  flex-direction: column;
+  justify-content: center;
+  background: white;
+  gap: 4px;
+  color: #243756;
+  min-width: 0;
+  font-size: 13px;
+  box-shadow: 0 2px 3px #23417506;
+}
+.archMap button svg,
+.archInfo svg,
+.archGuards svg,
+.archFoot > svg,
+.msReceipt svg:not(.btn svg) {
+  color: #2662dc;
+  flex-shrink: 0;
+}
+.archMap button[aria-pressed="true"],
+.archFlow button[aria-pressed="true"] {
+  border-color: #3874f1;
+  background: #eaf2ff;
+  color: #154ac0;
+  box-shadow: 0 0 0 2px #296ffa12;
+}
+.archMap small {
+  font-size: 11px;
+}
+.archInfo {
+  align-items: flex-start;
+  border-left: 1px solid #e4eaf4;
+  padding: 8px 0 8px 20px;
+}
+.archInfo h3,
+.archState h3 {
+  font-size: 16px;
+}
+.arch p,
+.msReceipt p {
+  line-height: 1.75;
+  color: #435979;
+  overflow-wrap: anywhere;
+}
+.arch code {
+  font-size: 11px;
+  color: #315b9c;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.archWeights {
+  width: 100%;
+  margin: auto 0;
+}
+.archWeights div {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  border-bottom: 1px solid #edf1f8;
+  padding: 6px 0;
+  color: #415574;
+}
+.archWeights b {
+  color: #2053bc;
+  font-variant-numeric: tabular-nums;
+}
+.archFoot,
+.msReceipt,
+.msPending {
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #f3f7fe;
+  overflow-wrap: anywhere;
+}
+.archFoot small {
+  margin-top: 4px;
+  display: block;
+}
+.archFoot .grow {
+  min-width: 150px;
+  flex: 1;
+}
+.archFlow,
+.archGuards {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
+}
+.archFlow button {
+  min-height: 112px;
+  position: relative;
+}
+.archFlow button:nth-child(-n + 4):after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  border-top: 1px solid #8faedf;
+  right: -17px;
+  top: 50%;
+}
+.archFlow button:last-child {
+  border-style: dashed;
+}
+.archState {
+  align-items: flex-start;
+  padding: 10px 0;
+}
+.archFlow {
+  width: 100%;
+}
+.archGuards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.archGuards article {
+  padding: 12px 10px;
+  border-top: 2px solid #cfe1ff;
+  display: grid;
+  align-content: start;
+  gap: 9px;
+}
+.archGuards article > b {
+  font-weight: 500;
+  color: #294778;
+}
+.msQuick {
+  justify-content: space-between;
+}
+.msQuick button {
+  font-size: 13px;
+  color: #225bce;
+}
+.msSource {
+  padding: 10px 12px;
+  background: #f5f8fe;
+  border-radius: 9px;
+  gap: 7px 16px;
+}
+.msSource label {
+  min-width: 0;
+  max-width: 100%;
+  font-weight: 600;
+}
+.msSource select {
+  max-width: min(310px, 100%);
+  min-width: 0;
+  background: white;
+  border: 1px solid #dae4f4;
+  border-radius: 7px;
+  padding: 7px;
+}
+.msReceipt {
+  min-width: 0;
+  background: #f5f9ff;
+  border: 1px solid #dbe8ff;
+}
+.msProof {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.msProof summary {
+  cursor: pointer;
+  color: #214ea9;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 0;
+}
+.msProof blockquote {
+  border-left: 2px solid #9fbdff;
+  padding-left: 12px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.msSteps {
+  gap: 6px;
+}
+.msSteps span {
+  padding: 5px 8px;
+  background: #e5efff;
+  border-radius: 6px;
+  color: #214eaa;
+  font-size: 12px;
+}
+.msStart textarea {
+  resize: vertical;
+  min-height: 65px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dae5f6;
+  border-radius: 9px;
+  line-height: 1.6;
+  font: inherit;
+}
+.msStart,
+.msSource,
+.msProof blockquote,
+.archLayer,
+.archGuards article,
+.archFlow button,
+.msSteps span {
+  animation: sail-in 0.24s ease both;
+}
+@media (max-width: 1180px) {
+  .archGrid {
+    grid-template-columns: 1fr;
+  }
+  .archInfo {
+    padding: 12px 0 0;
+    border-left: 0;
+    border-top: 1px solid #e4eaf4;
+  }
+  .archWeights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+  }
+  .archWeights div {
+    gap: 6px;
+  }
+  .archShortcut span {
+    display: none;
+  }
+  .archShortcut {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 760px) {
+  .arch {
+    padding: 13px;
+  }
+  .archMap {
+    padding: 10px;
+    gap: 10px;
+  }
+  .archLayer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .archLabel {
+    grid-column: 1/-1;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .archLayer:after {
+    display: none;
+  }
+  .archMap button {
+    font-size: 12px;
+    padding: 9px 3px;
+    min-height: 64px;
+  }
+  .archMap button small,
+  .archTabs button small {
+    display: none;
+  }
+  .archTabs {
+    gap: 12px;
+    justify-content: space-between;
+  }
+  .archTabs button {
+    font-size: 13px;
+  }
+  .archFlow {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .archFlow button {
+    min-height: 84px;
+  }
+  .archFlow button:after {
+    display: none;
+  }
+  .archGuards {
+    grid-template-columns: 1fr;
+  }
+  .archInfo {
+    gap: 7px;
+  }
+  .msSource label,
+  .msSource select {
+    width: 100%;
+  }
+  .msQuick button,
+  .archInfo button,
+  .msProof summary {
+    min-height: 36px;
+  }
+  .msStart textarea {
+    min-height: 110px;
+  }
+  .msReceipt .actions,
+  .msStart .flex {
+    flex-wrap: wrap;
+  }
+  .archFoot {
+    padding: 10px;
+  }
+  .msReceipt {
+    padding: 11px;
+  }
+  .msReceipt h3 {
+    font-size: 14px;
+  }
+  .msStart .flex {
+    gap: 10px;
+  }
+  .archShortcut {
+    height: 34px;
+    width: 32px;
+    justify-content: center;
+  }
+  .archShortcut svg {
+    flex-shrink: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arch *,
+  .msStart,
+  .msSource,
+  .msSteps span,
+  .msProof blockquote,
+  .archShortcut {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.msEvents {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 4px 20px;
+}
+.msEvents > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 0;
+  border-bottom: 1px solid #e0e9f5;
+}
+.msEvents small {
+  white-space: nowrap;
+}
+.msProof blockquote p {
+  white-space: pre-line;
+}
